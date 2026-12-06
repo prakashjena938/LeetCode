@@ -153,4 +153,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1114-print-in-order](https://github.com/prakashjena938/LeetCode/tree/master/1114-print-in-order) |
+## Database
+|  |
+| ------- |
+| [0511-game-play-analysis-i](https://github.com/prakashjena938/LeetCode/tree/master/0511-game-play-analysis-i) |
 <!---LeetCode Topics End-->
